@@ -1,0 +1,54 @@
+:root {
+  /* Variables globales*/
+  --fondo:#182130; --tarjeta:#00011c; --acento:#01b807;
+  --muted:#fff; --peligro:#e53e3e; --radio:15px; --editables:#122dd9;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin:0; padding:20px; background:var(--fondo); color:#fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+header { text-align:center; margin-bottom:18px; }
+h1 { margin:0; font-size:0.8cm; }
+
+.contenedor { display:grid; gap:15px; max-width:1100px; margin:0 auto; }
+
+.tarjeta { background:var(--tarjeta); padding:15px; border-radius:var(--radio); }
+
+.grid-formulario { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:10px; }
+label { font-size:.9rem; display:flex; flex-direction:column; }
+input, select {
+  margin-top:6px; padding:8px; font-size:.95rem;
+  border:1px solid #e6e9ef; border-radius:8px; outline:none;
+}
+.acciones-formulario { display:flex; gap:8px; }
+
+/* Botones principales */
+button { padding:8px 12px; border:0; border-radius:8px; font-weight:600; cursor:pointer; }
+#btn-guardar { background:var(--acento); color:#fff; }
+#btn-cancelar { background: var(--peligro); color:#fff; }
+#btn-borrar-todo { background:var(--peligro); color:#fff; }
+
+/* Controles: buscador, orden y borrar todo */
+.controles { display:flex; justify-content:center; align-items:center; gap:25px; margin-top:15px; }
+.controles input, .controles select, .controles button {
+  width:200px; height:40px; border-radius:10px; box-sizing:border-box;
+}
+
+/* Tabla de productos */
+table { width:100%; border-collapse:collapse; font-size:.57cm; color:#f6e3e3; }
+thead th, tbody td { padding:10px 8px; border-bottom:1px solid #fff; }
+thead th { color:var(--muted); text-align:left; }
+
+
+.btn-editar { background:var(--editables);color: #fff ; }
+.btn-eliminar { background:var(--peligro); color:#fff; }
+
+.resumen { display:flex; justify-content:flex-end; gap:18px; margin-top:10px; color:var(--muted); font-size:.95rem; }
+
+.oculto { display:none!important; }
+.Estudiante { text-align:center; color:rgba(255,255,255,.5); }
